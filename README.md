@@ -52,21 +52,15 @@ Python · Pandas · Librosa · Scikit-learn · PCA · K-Means · Streamlit
 
 **Languages & Data**
 
-Python
-MySQL
+Python · MySQL
 
 **Data Science & Machine Learning**
 
-Pandas
-NumPy
-Scikit Learn
-
+Pandas · NumPy · Scikit Learn
 
 **Visualization & Tools**
 
-Tableau
-Streamlit
-Git
+Tableau · Streamlit · Git
 
 ## Currently
 
