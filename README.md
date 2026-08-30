@@ -1,4 +1,4 @@
-# Hi, I'm Martin 👋
+# Hi, I'm Martin
 
 I'm an aspiring **Data Scientist** currently learning and building projects in **Data Science & AI**.
 
@@ -48,7 +48,7 @@ An unsupervised machine learning project that groups songs into different **vibe
 **Technologies:**
 Python · Pandas · Librosa · Scikit-learn · PCA · K-Means · Streamlit
 
-## 🛠️ Technologies
+## Technologies
 
 **Languages & Data**
 
